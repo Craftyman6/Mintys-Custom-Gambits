@@ -1,0 +1,1745 @@
+{
+  "formatVersion": 1,
+  "id": "tp-83b5bd02",
+  "name": "Meme Text",
+  "author": "",
+  "summary": "",
+  "description": "",
+  "version": "1.0.0",
+  "gameBuild": "24858528",
+  "createdAt": "2026-11-27T02:27:59.878Z",
+  "updatedAt": "2026-12-01T13:51:50.468Z",
+  "images": [],
+  "sprites": [],
+  "texts": [
+    {
+      "section": "utils",
+      "key": "cant-buy-pieces",
+      "values": [
+        {
+          "lang": "*",
+          "value": "No room, dumbass."
+        }
+      ],
+      "original": "No room left,<br>sell a chess piece first!"
+    },
+    {
+      "section": "utils",
+      "key": "cant-buy-gambit",
+      "values": [
+        {
+          "lang": "*",
+          "value": "No room, dumbass."
+        }
+      ],
+      "original": "No room left,<br>sell a Gambit first!"
+    },
+    {
+      "section": "boss-infos",
+      "key": "incoming-info",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Next guy"
+        }
+      ],
+      "original": "Incoming Boss"
+    },
+    {
+      "section": "boss-infos",
+      "key": "portal-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Hi Carol"
+        }
+      ],
+      "original": "Hikarul the Banished"
+    },
+    {
+      "section": "boss-infos",
+      "key": "clock-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Kev Bork Lick"
+        }
+      ],
+      "original": "Kev Borclick"
+    },
+    {
+      "section": "boss-infos",
+      "key": "final-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Big Guy"
+        }
+      ],
+      "original": "Mighty Kasparov"
+    },
+    {
+      "section": "start-run",
+      "key": "start-run",
+      "values": [
+        {
+          "lang": "*",
+          "value": "From the start!"
+        }
+      ],
+      "original": "Start run!"
+    },
+    {
+      "section": "main-menu",
+      "key": "play",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Gamboinging time!"
+        }
+      ],
+      "original": "Play!"
+    },
+    {
+      "section": "main-menu",
+      "key": "quit",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Give up"
+        }
+      ],
+      "original": "Quit"
+    },
+    {
+      "section": "run-info",
+      "key": "info",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tell me more"
+        }
+      ],
+      "original": "Info"
+    },
+    {
+      "section": "run-info",
+      "key": "next",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GO NEXT"
+        }
+      ],
+      "original": "NEXT"
+    },
+    {
+      "section": "run-info",
+      "key": "wait",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Hold up"
+        }
+      ],
+      "original": "Wait"
+    },
+    {
+      "section": "rarity",
+      "key": "strain",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Super Legendary"
+        }
+      ],
+      "original": "Strain"
+    },
+    {
+      "section": "pause-menu",
+      "key": "resume",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Take me back"
+        }
+      ],
+      "original": "Resume"
+    },
+    {
+      "section": "credits",
+      "key": "heroes",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Extra hot people"
+        }
+      ],
+      "original": "Community Heroes"
+    },
+    {
+      "section": "piece-wheel",
+      "key": "stop",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GAMBLE!"
+        }
+      ],
+      "original": "STOP !!"
+    },
+    {
+      "section": "piece-wheel",
+      "key": "skip",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Hell na"
+        }
+      ],
+      "original": "Don't take"
+    },
+    {
+      "section": "ingame",
+      "key": "explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Whelp. That just happened."
+        }
+      ],
+      "original": "Let's start again!"
+    },
+    {
+      "section": "ingame",
+      "key": "last-chance",
+      "values": [
+        {
+          "lang": "*",
+          "value": "If I had a nickel for every time you stalemated this stage, I'd have two nickels."
+        }
+      ],
+      "original": "Last chance!"
+    },
+    {
+      "section": "ingame",
+      "key": "pat-lose-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "imagine dying to stalemate lol"
+        }
+      ],
+      "original": "Not quite what was planned..."
+    },
+    {
+      "section": "ingame",
+      "key": "cant-play",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Help..."
+        }
+      ],
+      "original": "Can't play!"
+    },
+    {
+      "section": "ingame",
+      "key": "trap",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Get me out!"
+        }
+      ],
+      "original": "Trapped!"
+    },
+    {
+      "section": "ingame",
+      "key": "enemy-turn-skipped",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Nuh uh!"
+        }
+      ],
+      "original": "Enemy turn skip!"
+    },
+    {
+      "section": "ingame",
+      "key": "definitive-promotion",
+      "values": [
+        {
+          "lang": "*",
+          "value": "I'm a real boy now!"
+        }
+      ],
+      "original": "Permanent Promotion!"
+    },
+    {
+      "section": "ingame",
+      "key": "copy",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Perkelated!"
+        }
+      ],
+      "original": "Copy piece!"
+    },
+    {
+      "section": "ingame",
+      "key": "retry",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Run that back"
+        }
+      ],
+      "original": "Retry"
+    },
+    {
+      "section": "result",
+      "key": "title",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Nicely done"
+        }
+      ],
+      "original": "Results"
+    },
+    {
+      "section": "result",
+      "key": "button-text",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Get me out"
+        }
+      ],
+      "original": "GET MY $&!!"
+    },
+    {
+      "section": "result",
+      "key": "stalemate-reset",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Never punished"
+        }
+      ],
+      "original": "Boss cleared! Stalemate counter reset."
+    },
+    {
+      "section": "lose",
+      "key": "gameover",
+      "values": [
+        {
+          "lang": "*",
+          "value": "RIP"
+        }
+      ],
+      "original": "GAME OVER"
+    },
+    {
+      "section": "win",
+      "key": "success",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GGs!"
+        }
+      ],
+      "original": "SUCCESS!"
+    },
+    {
+      "section": "board-placement",
+      "key": "go",
+      "values": [
+        {
+          "lang": "*",
+          "value": "HIT IT!!"
+        }
+      ],
+      "original": "GO!!"
+    },
+    {
+      "section": "shop",
+      "key": "explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "goodbye interest"
+        }
+      ],
+      "original": "UPGRADE YOUR RUN!"
+    },
+    {
+      "section": "shop",
+      "key": "reroll",
+      "values": [
+        {
+          "lang": "*",
+          "value": "One more"
+        }
+      ],
+      "original": "Reroll"
+    },
+    {
+      "section": "shop",
+      "key": "upgrade",
+      "values": [
+        {
+          "lang": "*",
+          "value": "I need more"
+        }
+      ],
+      "original": "Upgrade"
+    },
+    {
+      "section": "shop",
+      "key": "lock",
+      "values": [
+        {
+          "lang": "*",
+          "value": "later"
+        }
+      ],
+      "original": "Locked!"
+    },
+    {
+      "section": "shop",
+      "key": "unlock",
+      "values": [
+        {
+          "lang": "*",
+          "value": "nvm"
+        }
+      ],
+      "original": "Unlocked!"
+    },
+    {
+      "section": "shop",
+      "key": "next",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GO NEXT"
+        }
+      ],
+      "original": "NEXT!"
+    },
+    {
+      "section": "shop",
+      "key": "warning-lock",
+      "values": [
+        {
+          "lang": "*",
+          "value": "you locked something btw"
+        }
+      ],
+      "original": "Careful, you have locked items in the Shop, rerolling will also reroll them!"
+    },
+    {
+      "section": "shop",
+      "key": "reroll-anyway",
+      "values": [
+        {
+          "lang": "*",
+          "value": "don't care"
+        }
+      ],
+      "original": "Reroll anyway!"
+    },
+    {
+      "section": "hide",
+      "key": "hide",
+      "values": [
+        {
+          "lang": "*",
+          "value": "DOWN AND FRONT"
+        }
+      ],
+      "original": "HIDE"
+    },
+    {
+      "section": "tile-placement",
+      "key": "explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Place optimally"
+        }
+      ],
+      "original": "Select the tile to replace with this one."
+    },
+    {
+      "section": "tile-placement",
+      "key": "confirmation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Life or death for tile?"
+        }
+      ],
+      "original": "This tile is already modified, change it anyway?"
+    },
+    {
+      "section": "tile-placement",
+      "key": "yes",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Death"
+        }
+      ],
+      "original": "Yes"
+    },
+    {
+      "section": "tile-placement",
+      "key": "no",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Life"
+        }
+      ],
+      "original": "No"
+    },
+    {
+      "section": "choice",
+      "key": "choose",
+      "values": [
+        {
+          "lang": "*",
+          "value": "PICK ME"
+        }
+      ],
+      "original": "CHOOSE"
+    },
+    {
+      "section": "choice",
+      "key": "take",
+      "values": [
+        {
+          "lang": "*",
+          "value": "PICK ME"
+        }
+      ],
+      "original": "TAKE"
+    },
+    {
+      "section": "choice",
+      "key": "skip",
+      "values": [
+        {
+          "lang": "*",
+          "value": "na"
+        }
+      ],
+      "original": "Skip"
+    },
+    {
+      "section": "gachapon",
+      "key": "choose_piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Take your pick"
+        }
+      ],
+      "original": "Choose a piece"
+    },
+    {
+      "section": "gachapon",
+      "key": "choose_gambit",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Take your pick"
+        }
+      ],
+      "original": "Choose a gambit."
+    },
+    {
+      "section": "gachapon",
+      "key": "choose_tile",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Take your pick"
+        }
+      ],
+      "original": "Choose a tile."
+    },
+    {
+      "section": "board-placement",
+      "key": "progression",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Where am I?"
+        }
+      ],
+      "original": "Progression"
+    },
+    {
+      "section": "quick-restart",
+      "key": "explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tip: giving Botezzaro a queen to lick increases your luck!"
+        }
+      ],
+      "original": "While in game, hold R to restart a run."
+    },
+    {
+      "section": "UI",
+      "key": "quick-restart",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Run that back"
+        }
+      ],
+      "original": "Quick restart"
+    },
+    {
+      "section": "start-run",
+      "key": "continue",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Bring me back"
+        }
+      ],
+      "original": "Continue"
+    },
+    {
+      "section": "run-info",
+      "key": "max-piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "You don't need more"
+        }
+      ],
+      "original": "Max Piece on Board"
+    },
+    {
+      "section": "board-placement",
+      "key": "strategy",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Don't fuck up!"
+        }
+      ],
+      "original": "Prepare your strategy!"
+    },
+    {
+      "section": "strain",
+      "key": "play-first-disclaimer",
+      "values": [
+        {
+          "lang": "*",
+          "value": "king diff btw"
+        }
+      ],
+      "original": "Your opponent plays first!"
+    },
+    {
+      "section": "run-info",
+      "key": "piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons"
+        }
+      ],
+      "original": "Pieces"
+    },
+    {
+      "section": "board-placement",
+      "key": "pieces",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons"
+        }
+      ],
+      "original": "Pieces"
+    },
+    {
+      "section": "result",
+      "key": "piece_moved",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons Moved"
+        }
+      ],
+      "original": "Pieces Moved"
+    },
+    {
+      "section": "result",
+      "key": "piece_captured",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons Captured"
+        }
+      ],
+      "original": "Pieces Captured"
+    },
+    {
+      "section": "result",
+      "key": "captured-piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Farts ($1 each)"
+        }
+      ],
+      "original": "Captured Pieces ($1 each)"
+    },
+    {
+      "section": "result",
+      "key": "piece_purchased",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons Purchased"
+        }
+      ],
+      "original": "Pieces Purchased"
+    },
+    {
+      "section": "result",
+      "key": "piece_lost",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Goons Lost"
+        }
+      ],
+      "original": "Pieces Lost"
+    },
+    {
+      "section": "result",
+      "key": "bonus",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Blunders ($1 every terrible move)"
+        }
+      ],
+      "original": "Bonus interest ($1 every $5, max $5)"
+    },
+    {
+      "section": "result",
+      "key": "bonus_strain",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Blunders ($1 every terrible move)"
+        }
+      ],
+      "original": "Bonus interest ($1 every $15, max $5)"
+    },
+    {
+      "section": "result",
+      "key": "default-reward",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Pity cash"
+        }
+      ],
+      "original": "Win Reward"
+    },
+    {
+      "section": "utils",
+      "key": "launch",
+      "values": [
+        {
+          "lang": "*",
+          "value": "YEET"
+        }
+      ],
+      "original": "LAUNCH"
+    },
+    {
+      "section": "run-info",
+      "key": "progression",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Where am I?"
+        }
+      ],
+      "original": "Progression"
+    },
+    {
+      "section": "start-run",
+      "key": "no-run",
+      "values": [
+        {
+          "lang": "*",
+          "value": "You got nothin'"
+        }
+      ],
+      "original": "No run in progress"
+    },
+    {
+      "section": "ingame",
+      "key": "see-stats",
+      "values": [
+        {
+          "lang": "*",
+          "value": "What went wrong?"
+        }
+      ],
+      "original": "See stats"
+    },
+    {
+      "section": "ingame",
+      "key": "already-used",
+      "values": [
+        {
+          "lang": "*",
+          "value": "I'm dry..."
+        }
+      ],
+      "original": "Already used..."
+    },
+    {
+      "section": "result",
+      "key": "most_used_piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Most Used Goon"
+        }
+      ],
+      "original": "Most Used Piece"
+    },
+    {
+      "section": "pause-menu",
+      "key": "main-menu",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Get me out"
+        }
+      ],
+      "original": "Main Menu"
+    },
+    {
+      "section": "q-a",
+      "key": "report",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Play Balatro instead"
+        }
+      ],
+      "original": "Report a bug"
+    },
+    {
+      "section": "boss-infos",
+      "key": "deer-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tile Toucher"
+        }
+      ],
+      "original": "Tal the Cursed"
+    },
+    {
+      "section": "boss-infos",
+      "key": "mask-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Brokezzaro"
+        }
+      ],
+      "original": "Botezzaro"
+    },
+    {
+      "section": "boss-infos",
+      "key": "geisha-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Judy"
+        }
+      ],
+      "original": "Judit Polgeisha"
+    },
+    {
+      "section": "boss-infos",
+      "key": "computer-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Bot"
+        }
+      ],
+      "original": "M3CH4GNUS C4RLS3N"
+    },
+    {
+      "section": "boss-infos",
+      "key": "computer-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Confuses your queens from your queens."
+        }
+      ],
+      "original": "Shuffle your pieces and make them unreadable during the formation phase."
+    },
+    {
+      "section": "boss-infos",
+      "key": "geisha-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Check the wiki to see the enemy formation."
+        }
+      ],
+      "original": "You can't see your opponent's formation during the formation phase."
+    },
+    {
+      "section": "boss-infos",
+      "key": "mask-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Captures its own elite piece."
+        }
+      ],
+      "original": "Capturing on a tile with the same color as the mask makes it crumble."
+    },
+    {
+      "section": "boss-infos",
+      "key": "portal-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Touches you inappropriately."
+        }
+      ],
+      "original": "You can't use your Stock during the game."
+    },
+    {
+      "section": "boss-infos",
+      "key": "clock-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "I'm so blue..."
+        }
+      ],
+      "original": "The boss selects 2 of its pieces and applies <color=#00BEFF>STASIS</color> state to them."
+    },
+    {
+      "section": "boss-infos",
+      "key": "deer-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Either touches all or none of your modified tiles."
+        }
+      ],
+      "original": "Place 5 <sprite=13> CURSED TILES on the board."
+    },
+    {
+      "section": "boss-infos",
+      "key": "fish-name",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Fish!"
+        }
+      ],
+      "original": "Jawby Fisher"
+    },
+    {
+      "section": "boss-infos",
+      "key": "fish-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Magically makes you forget about the boss ability."
+        }
+      ],
+      "original": "When this boss captures a piece, it destroys a random piece in your Stock."
+    },
+    {
+      "section": "boss-infos",
+      "key": "final-power",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Allan. We are so fucked."
+        }
+      ],
+      "original": "When the boss captures a piece, skip your next turn."
+    },
+    {
+      "section": "start-run",
+      "key": "in-game-state",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GAMBOINGING"
+        }
+      ],
+      "original": "IN GAME"
+    },
+    {
+      "section": "start-run",
+      "key": "in-shop-state",
+      "values": [
+        {
+          "lang": "*",
+          "value": "THRIFTING"
+        }
+      ],
+      "original": "SHOP"
+    },
+    {
+      "section": "start-run",
+      "key": "in-placement-state",
+      "values": [
+        {
+          "lang": "*",
+          "value": "SCHEMING"
+        }
+      ],
+      "original": "PIECES PLACEMENT"
+    },
+    {
+      "section": "sold-out",
+      "key": "sold-out",
+      "values": [
+        {
+          "lang": "*",
+          "value": "GO HOME!! GO HOME!! GO HOME!!"
+        }
+      ],
+      "original": "SOLD OUT!! SOLD OUT!! SOLD OUT!!"
+    },
+    {
+      "section": "gambit",
+      "key": "lock_description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Best gambit in the game."
+        }
+      ],
+      "original": "Can't be sold. Upgrade your board to destroy it."
+    },
+    {
+      "section": "difficulty",
+      "key": "title",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Pick your poison"
+        }
+      ],
+      "original": "Difficulty selection"
+    },
+    {
+      "section": "difficulty",
+      "key": "custom",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Lemme cook"
+        }
+      ],
+      "original": "Custom Mode"
+    },
+    {
+      "section": "piece",
+      "key": "rook",
+      "values": [
+        {
+          "lang": "*",
+          "value": "TOWER"
+        }
+      ],
+      "original": "ROOK"
+    },
+    {
+      "section": "piece",
+      "key": "pawn",
+      "values": [
+        {
+          "lang": "*",
+          "value": "BAIT"
+        }
+      ],
+      "original": "PAWN"
+    },
+    {
+      "section": "piece",
+      "key": "knight",
+      "values": [
+        {
+          "lang": "*",
+          "value": "HORSEY"
+        }
+      ],
+      "original": "KNIGHT"
+    },
+    {
+      "section": "piece",
+      "key": "bishop",
+      "values": [
+        {
+          "lang": "*",
+          "value": "POPE"
+        }
+      ],
+      "original": "BISHOP"
+    },
+    {
+      "section": "piece",
+      "key": "queen",
+      "values": [
+        {
+          "lang": "*",
+          "value": "BADDIE"
+        }
+      ],
+      "original": "QUEEN"
+    },
+    {
+      "section": "piece",
+      "key": "king",
+      "values": [
+        {
+          "lang": "*",
+          "value": "BUTT"
+        }
+      ],
+      "original": "KING"
+    },
+    {
+      "section": "main-menu",
+      "key": "credits",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Hot people"
+        }
+      ],
+      "original": "Credits"
+    },
+    {
+      "section": "credits",
+      "key": "header",
+      "values": [
+        {
+          "lang": "*",
+          "value": "HOT PEOPLE"
+        }
+      ],
+      "original": "CREDITS"
+    },
+    {
+      "section": "main-menu",
+      "key": "collection",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tell me more"
+        }
+      ],
+      "original": "Collection"
+    },
+    {
+      "section": "strain",
+      "key": "no-queen-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Just use the queen you started with"
+        }
+      ],
+      "original": "Can't find any <sprite=10> <color=^>QUEEN</color> in the shop."
+    },
+    {
+      "section": "strain",
+      "key": "no-graveyard-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "1.5.0 never existed"
+        }
+      ],
+      "original": "The Graveyard is disabled."
+    },
+    {
+      "section": "strain",
+      "key": "play-first-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Must sacriface a pawn at the start of each game"
+        }
+      ],
+      "original": "Your opponent ALWAYS plays first."
+    },
+    {
+      "section": "strain",
+      "key": "gambit-expire-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Gambits are optional"
+        }
+      ],
+      "original": "Your Gambits disappear after 5 games."
+    },
+    {
+      "section": "strain",
+      "key": "first-raw-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Must land on your phantom and gold tiles"
+        }
+      ],
+      "original": "You can only <color=©>LAND</color> a piece on the first row."
+    },
+    {
+      "section": "strain",
+      "key": "locks-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Start the run with 3 of the best gambits in the game"
+        }
+      ],
+      "original": "Start the run with 3 locks on Gambits. Upgrading the Board destroys a lock."
+    },
+    {
+      "section": "strain",
+      "key": "costly-promotion-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Sorry, did you wanna promote?"
+        }
+      ],
+      "original": "<rainb l=0.5>PROMOTION </rainb>costs money."
+    },
+    {
+      "section": "strain",
+      "key": "20-percent-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Buy Shop Card's to revert this strain"
+        }
+      ],
+      "original": "Every price is increased by 20%."
+    },
+    {
+      "section": "strain",
+      "key": "big-crumble-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Must choose your favorite daughter to save from crumbling"
+        }
+      ],
+      "original": "On <shake>Crumble Mode</shake>, tiles fall 3 by 3."
+    },
+    {
+      "section": "strain",
+      "key": "random-promotion-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Sorry, did you wanna promote?"
+        }
+      ],
+      "original": "<rainb l=0.5>PROMOTION </rainb>proposes 2 random pieces and a <sprite=9> <color=£>KING</color>."
+    },
+    {
+      "section": "strain",
+      "key": "costly-wait-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Waiting is unoptimal"
+        }
+      ],
+      "original": "<color=µ>WAITING</color> costs <color=*>$1</color><br><i>(Cost nothing against Kev Borclick if needed)."
+    },
+    {
+      "section": "strain",
+      "key": "queen-army-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "You're not the only one that can duplicate queens, y'know"
+        }
+      ],
+      "original": "Each game has at least a <sprite=10> <color=^>QUEEN</color> for your opponent."
+    },
+    {
+      "section": "strain",
+      "key": "no-hero-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Blessing tiles required this run"
+        }
+      ],
+      "original": "Capturing 5 pieces with the same piece in a game turns it into a random piece."
+    },
+    {
+      "section": "strain",
+      "key": "crumble-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "1% chance to end your run randomly"
+        }
+      ],
+      "original": "<color=©>LANDING</color> has a <color=Ø> 1/3 chance</color> to make a random tile <shake>Crumble</shake>."
+    },
+    {
+      "section": "strain",
+      "key": "big-interest-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Just don't shop"
+        }
+      ],
+      "original": "Interest is now <color=*>$1 for every $15</color>."
+    },
+    {
+      "section": "strain",
+      "key": "modificator-army-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Crumblers have your address"
+        }
+      ],
+      "original": "Each game has at least one enemy piece with a modifier."
+    },
+    {
+      "section": "strain",
+      "key": "tile-exhaust-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Stop cheesing my game"
+        }
+      ],
+      "original": "Triggering a tile disables it for the rest of the current game."
+    },
+    {
+      "section": "strain",
+      "key": "difficult-start-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "There was a third piece?"
+        }
+      ],
+      "original": "Start the run with only 2 pieces."
+    },
+    {
+      "section": "strain",
+      "key": "stock-locks-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Land 'em if you got 'em"
+        }
+      ],
+      "original": "The Stock has 4 rooms instead of 7."
+    },
+    {
+      "section": "strain",
+      "key": "final-boss-description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Must spend 1 hour on each run"
+        }
+      ],
+      "original": "Unlock the Stage 6!"
+    },
+    {
+      "section": "bonus",
+      "key": "broken_wheel_description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Your only source of queens"
+        }
+      ],
+      "original": "At the start of a run, you can choose one of your starting pieces."
+    },
+    {
+      "section": "bonus",
+      "key": "pocket_money_description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Just enough to starting cash to yearn for that interest cap"
+        }
+      ],
+      "original": "Start the run with <color=*>$10</color>."
+    },
+    {
+      "section": "bonus",
+      "key": "modified_tile_description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Start with tiles in the worst locations"
+        }
+      ],
+      "original": "Start the run with 3 random modified tiles."
+    },
+    {
+      "section": "bonus",
+      "key": "cool_start_description",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Hold right click at the top right of the screen for money!"
+        }
+      ],
+      "original": "Start the run with a random Gambit."
+    },
+    {
+      "section": "ingame",
+      "key": "turn-skipped",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Mog counter :"
+        }
+      ],
+      "original": "Turn skipped :"
+    },
+    {
+      "section": "piece-wheel",
+      "key": "title",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Let's go gambling!"
+        }
+      ],
+      "original": "Piece Wheels"
+    },
+    {
+      "section": "ingame",
+      "key": "elite",
+      "values": [
+        {
+          "lang": "*",
+          "value": "A <shake>piece</shake> of shit"
+        }
+      ],
+      "original": "This piece can only be captured last!"
+    },
+    {
+      "section": "ingame",
+      "key": "magician",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Congradulations on your transition!"
+        }
+      ],
+      "original": "<color=©>LANDING</color> (placing a piece from stock to board during a game) <br>turns this piece into a <sprite=10> <color=^>QUEEN</color>."
+    },
+    {
+      "section": "ingame",
+      "key": "crumbler",
+      "values": [
+        {
+          "lang": "*",
+          "value": "The void is asking for sacrifices again"
+        }
+      ],
+      "original": "While this piece is on the board, capturing a piece makes a random tile <shake>Crumble</shake>."
+    },
+    {
+      "section": "ingame",
+      "key": "invoker",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Invoker? I hardly know her"
+        }
+      ],
+      "original": "On <color=µ>WAIT</color>, create a copy of this piece on a random tile."
+    },
+    {
+      "section": "ingame",
+      "key": "clock-boss",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Wait a minute..."
+        }
+      ],
+      "original": "This piece can't be captured <br>(Use a <color=µ>WAIT</color> X times to remove this state)."
+    },
+    {
+      "section": "sell",
+      "key": "last-piece",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Thin ice, buster!"
+        }
+      ],
+      "original": "Last Piece!"
+    },
+    {
+      "section": "result",
+      "key": "button-text-graveyard",
+      "values": [
+        {
+          "lang": "*",
+          "value": "but evil"
+        }
+      ],
+      "original": "and open Graveyard"
+    },
+    {
+      "section": "promotion",
+      "key": "disclaimer",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Promoted pieces become permanent when blessed"
+        }
+      ],
+      "original": "Promoted pieces are reset to <sprite=5> PAWN after this game!"
+    },
+    {
+      "section": "promotion",
+      "key": "free",
+      "values": [
+        {
+          "lang": "*",
+          "value": "$1000"
+        }
+      ],
+      "original": "FREE"
+    },
+    {
+      "section": "piece",
+      "key": "pawn-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Does nothing. Useless. Pointless."
+        }
+      ],
+      "original": "Moves 1 square forward, captures 1 square diagonally."
+    },
+    {
+      "section": "piece",
+      "key": "rook-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Gives protective tiles occassionally"
+        }
+      ],
+      "original": "Moves any number of squares, vertically or horizontally."
+    },
+    {
+      "section": "piece",
+      "key": "knight-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Kasparov kryptonite"
+        }
+      ],
+      "original": "Moves in an \"L\" shape <br>(2 squares in one direction, then 1 perpendicular)."
+    },
+    {
+      "section": "piece",
+      "key": "bishop-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Sorry, you wanted your tile color achievements?"
+        }
+      ],
+      "original": "Moves any number of squares diagonally."
+    },
+    {
+      "section": "piece",
+      "key": "queen-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "The only real piece"
+        }
+      ],
+      "original": "Moves any number of squares in any direction."
+    },
+    {
+      "section": "piece",
+      "key": "king-explanation",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Wannabe queen"
+        }
+      ],
+      "original": "Moves 1 square in any direction."
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-2-desc",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Choose between a pawn and a pawn"
+        }
+      ],
+      "original": "Choose 1 among 2 random Chess Piece"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-3-desc",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Choose between a pawn, pawn, and a pawn"
+        }
+      ],
+      "original": "Choose 1 among 3 random Chess Piece"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-1-desc",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Pawn in a box"
+        }
+      ],
+      "original": "Get 1 random Chess Piece"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-tile-1-desc",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Plinko"
+        }
+      ],
+      "original": "Earn 1 modified tile among 2 choices."
+    },
+    {
+      "section": "gachapon",
+      "key": "token-tile-2-desc",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Rigged plinko"
+        }
+      ],
+      "original": "Earn 1 modified tile among 3 choices."
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-1",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Chess Lootbox"
+        }
+      ],
+      "original": "Chess Token I"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-2",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Chess Lootbox"
+        }
+      ],
+      "original": "Chess Token II"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-chess-3",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Chess Lootbox"
+        }
+      ],
+      "original": "Chess Token III"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-gambit-1",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Gambit Lootbox"
+        }
+      ],
+      "original": "Gambit Token"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-tile-1",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tile Lootbox"
+        }
+      ],
+      "original": "Tile Token I"
+    },
+    {
+      "section": "gachapon",
+      "key": "token-tile-2",
+      "values": [
+        {
+          "lang": "*",
+          "value": "Tile Lootbox"
+        }
+      ],
+      "original": "Tile Token II"
+    }
+  ],
+  "textures": [],
+  "audio": []
+}
